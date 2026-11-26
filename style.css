@@ -47,9 +47,6 @@ h1 .vn { font-size: 1.1rem; font-weight: 400; color: var(--muted); white-space: 
 
 .skills { margin: 0; padding-left: 1.2em; }
 .skills li { padding: 2px 0; }
-.courses .row { display: flex; flex-wrap: wrap; column-gap: 16px; }
-.courses li { text-align: left; }
-.courses .by { margin-left: auto; color: var(--muted); }
 
 @media (max-width: 640px) {
   .intro { flex-direction: column; align-items: flex-start; gap: 16px; }
